@@ -1,0 +1,9 @@
+pandas
+nltk
+spacy
+scikit-learn
+PyPDF2
+python-docx
+docx2txt
+sentence-transformers
+streamlit
